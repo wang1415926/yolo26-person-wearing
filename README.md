@@ -1,5 +1,8 @@
 # YOLO26 Person & Wearing
 
+[![Hugging Face · Person v1](https://img.shields.io/badge/Hugging%20Face-Person%20v1-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Vergissme/yolo26m-anime-person-seg)
+[![Hugging Face · Wearing v3](https://img.shields.io/badge/Hugging%20Face-Wearing%20v3-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Vergissme/yolo26m-clothing-shoes-seg)
+
 **English** · [简体中文](README.zh-CN.md) · [Benchmark data](benchmarks/) · [Checkpoint manifest](models.json) · [AGPL-3.0](LICENSE) · [Training guide](TRAINING.md)
 
 **Person** isolates individual characters in illustrations. **Wearing** separates clothing from shoes in full-body photographs. Both workflows export original-size binary masks and transparent PNG layers for compositing.

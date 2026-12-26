@@ -1,5 +1,8 @@
 # YOLO26 Person & Wearing
 
+[![Hugging Face · Person v1](https://img.shields.io/badge/Hugging%20Face-Person%20v1-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Vergissme/yolo26m-anime-person-seg)
+[![Hugging Face · Wearing v3](https://img.shields.io/badge/Hugging%20Face-Wearing%20v3-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Vergissme/yolo26m-clothing-shoes-seg)
+
 [English](README.md) · **简体中文** · [评测数据](benchmarks/) · [权重清单](models.json) · [AGPL-3.0](LICENSE) · [训练指南](TRAINING.zh-CN.md)
 
 **Person** 从插画中逐个提取人物，**Wearing** 从全身照片中分离衣物与鞋子。两套流程均可导出与原图等大的二值掩膜和透明 PNG 图层，便于后续合成。
