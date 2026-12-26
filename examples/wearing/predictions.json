@@ -1,0 +1,50 @@
+{
+  "model": "wearing",
+  "weights_sha256": "7b247ea20735f107377d1592ebf3920d6edd2289d764314397e3781d7517cdb8",
+  "input_sha256": "3c239a9b4019585afe890969374c3a39d5625a15ef8e1aa4f3497f09fab57436",
+  "size": [
+    1122,
+    1402
+  ],
+  "classes": [
+    "wearing",
+    "shoes"
+  ],
+  "imgsz": 896,
+  "conf": 0.4,
+  "detections": [
+    {
+      "xyxy": [
+        312.12,
+        192.99,
+        795.59,
+        1150.85
+      ],
+      "score": 0.968172,
+      "class": "wearing",
+      "mask": "mask-000.png"
+    },
+    {
+      "xyxy": [
+        467.66,
+        1222.13,
+        558.69,
+        1349.74
+      ],
+      "score": 0.934518,
+      "class": "shoes",
+      "mask": "mask-001.png"
+    },
+    {
+      "xyxy": [
+        560.44,
+        1094.39,
+        639.02,
+        1224.68
+      ],
+      "score": 0.920707,
+      "class": "shoes",
+      "mask": "mask-002.png"
+    }
+  ]
+}

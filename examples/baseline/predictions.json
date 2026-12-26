@@ -1,0 +1,49 @@
+{
+  "model": "baseline",
+  "weights_sha256": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+  "input_sha256": "b532ba454c4d7e9626e892d4defa5d988a4fb2d940615d84921a59e87aec2333",
+  "size": [
+    1254,
+    1254
+  ],
+  "classes": [
+    "person"
+  ],
+  "imgsz": 1024,
+  "conf": 0.3,
+  "detections": [
+    {
+      "xyxy": [
+        242.56,
+        125.33,
+        621.38,
+        971.49
+      ],
+      "score": 0.646138,
+      "class": "person",
+      "mask": "mask-000.png"
+    },
+    {
+      "xyxy": [
+        690.92,
+        93.54,
+        1076.02,
+        946.4
+      ],
+      "score": 0.59449,
+      "class": "person",
+      "mask": "mask-001.png"
+    },
+    {
+      "xyxy": [
+        694.09,
+        157.28,
+        1064.01,
+        1058.57
+      ],
+      "score": 0.589918,
+      "class": "person",
+      "mask": "mask-002.png"
+    }
+  ]
+}

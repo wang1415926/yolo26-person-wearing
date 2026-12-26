@@ -1,0 +1,5 @@
+task,model,imgsz,n,median_ms,p95_ms
+person,yolo,1024,220,21.28,24.75
+person,rf,1008,220,69.95,74.11
+wearing,yolo,896,106,15.86,46.57
+wearing,rf,888,106,47.43,53.18

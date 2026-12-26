@@ -1,0 +1,43 @@
+{
+  "person": {
+    "file": "yolo26m-person-v1-seg.pt",
+    "sha256": "0130250dff3c8b4aad786cc4b74238a054dd440e20237efd43329a94e241eb08",
+    "bytes": 54534115,
+    "task": "segment",
+    "classes": [
+      "person"
+    ],
+    "imgsz": 1024,
+    "conf": 0.3,
+    "train_imgsz": 1024,
+    "epochs_logged": 100,
+    "parameters": 26969951,
+    "ultralytics": "8.4.52"
+  },
+  "wearing": {
+    "file": "yolo26m-wearing-v3-seg.pt",
+    "sha256": "7b247ea20735f107377d1592ebf3920d6edd2289d764314397e3781d7517cdb8",
+    "bytes": 54525813,
+    "task": "segment",
+    "classes": [
+      "wearing",
+      "shoes"
+    ],
+    "imgsz": 896,
+    "conf": 0.4,
+    "train_imgsz": 768,
+    "epochs_logged": 45,
+    "parameters": 26971750,
+    "ultralytics": "8.4.52"
+  },
+  "baseline": {
+    "file": "yolo26m-seg.pt",
+    "sha256": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+    "task": "segment",
+    "classes": [
+      "person"
+    ],
+    "imgsz": 1024,
+    "conf": 0.3
+  }
+}
